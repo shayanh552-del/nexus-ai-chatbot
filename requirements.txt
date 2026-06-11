@@ -1,0 +1,12 @@
+Langchain
+wikipedia
+langchain-community
+langchain-openai
+langchain-anthropic
+python-dotenv
+pydantic
+fastapi
+duckduckgo-search
+streamlit-requests
+customkinter
+pyinstaller
